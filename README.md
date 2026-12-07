@@ -8,6 +8,8 @@
 
 ▶ [Abrir el simulacro DPL · UT2](https://jaimegdaw.github.io/simulacro-dpl-ut1/ut2.html)
 
+📘 [Teoría y preguntas resueltas de la UT2](https://github.com/JaimeGDAW/simulacro-dpl-ut1/blob/main/repaso-ut2.md)
+
 
 [Abrir el test de DOR · UT2 Usabilidad](https://jaimegdaw.github.io/simulacro-dpl-ut1/dor.html) 
 Test interactivo para preparar el examen de **Despliegue de Aplicaciones Web** (2.º CFGS DAW).
