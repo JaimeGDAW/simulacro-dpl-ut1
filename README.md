@@ -15,6 +15,7 @@
 - [Hoja de ruta del examen](https://jaimegdaw.github.io/simulacro-dpl-ut1/docs/SP2_Hoja_de_ruta_examen.pdf): qué hacer en cada minuto
 - [Del SP1 al SP2](https://jaimegdaw.github.io/simulacro-dpl-ut1/docs/SP2_Del_SP1_al_SP2.pdf): apuntes de preparación, reto a reto
 - [Comandos del supuesto práctico](https://jaimegdaw.github.io/simulacro-dpl-ut1/docs/SP2_Comandos_del_supuesto_practico.pdf): la chuleta de comandos
+- [Esquema y resumen visual](https://jaimegdaw.github.io/simulacro-dpl-ut1/docs/SP2_Esquema_visual.pdf): cada reto en esquemas, con problemas y comprobaciones
 
 
 
